@@ -33,12 +33,12 @@
     -->
     <properties>
         <!-- the following properties set sane defaults when no revision properties are set from the command-line -->
-        <revision>1.18</revision>
+        <revision>1.21</revision>
         <changelist>.0-SNAPSHOT</changelist>
 
         <github.url>scm:git:git@github.com:dockstore/dockstore-cli.git</github.url>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <dockstore-core.version>1.18.0-rc.0</dockstore-core.version>
+        <dockstore-core.version>1.21.0</dockstore-core.version>
         <maven-failsafe.version>2.22.2</maven-failsafe.version>
         <maven-surefire.version>2.22.2</maven-surefire.version>
         <skipTests>false</skipTests>
@@ -226,7 +226,7 @@
                     <artifactId>maven-compiler-plugin</artifactId>
                     <version>3.10.1</version>
                     <configuration>
-                        <release>17</release>
+                        <release>21</release>
                         <showDeprecation>true</showDeprecation>
                     </configuration>
                 </plugin>
@@ -269,7 +269,7 @@
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
                     <artifactId>maven-dependency-plugin</artifactId>
-                    <version>3.3.0</version>
+                    <version>3.6.1</version>
                 </plugin>
                 <plugin>
                     <groupId>org.apache.maven.plugins</groupId>
@@ -529,7 +529,7 @@
                                     <version>3.8.1</version>
                                 </requireMavenVersion>
                                 <requireJavaVersion>
-                                    <version>[17.0,22.0)</version>
+                                    <version>[21.0,22.0)</version>
                                 </requireJavaVersion>
                                 <banDuplicatePomDependencyVersions />
                                 <bannedDependencies>
@@ -599,7 +599,7 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <configuration>
-                    <release>17</release>
+                    <release>21</release>
                 </configuration>
             </plugin>
             <plugin>
@@ -681,9 +681,9 @@
             <plugin>
                 <groupId>net.revelc.code</groupId>
                 <artifactId>impsort-maven-plugin</artifactId>
-                <version>1.8.0</version>
+                <version>1.12.0</version>
                 <configuration>
-                    <compliance>17</compliance>
+                    <compliance>21</compliance>
                 </configuration>
                 <executions>
                     <execution>
@@ -728,8 +728,7 @@
                     io.dockstore.common.SlowTest,
                     io.dockstore.common.BenchmarkTest,
                     io.dockstore.common.ToilOnlyTest,
-                    io.dockstore.client.cli.nested.WesTests,
-                    io.dockstore.common.BitBucketTest
+                    io.dockstore.client.cli.nested.WesTests
                 </excludeGroups>
             </properties>
 
@@ -752,7 +751,7 @@
                     <plugin>
                         <groupId>org.sonarsource.scanner.maven</groupId>
                         <artifactId>sonar-maven-plugin</artifactId>
-                        <version>3.9.1.2184</version>
+                        <version>5.5.0.6356</version>
                     </plugin>
                 </plugins>
             </build>
@@ -784,8 +783,7 @@
                     io.dockstore.client.cli.nested.SingularityTest,
                     io.dockstore.common.SlowTest,
                     io.dockstore.common.ToilOnlyTest,
-                    io.dockstore.client.cli.nested.WesTests,
-                    io.dockstore.common.BitBucketTest
+                    io.dockstore.client.cli.nested.WesTests
                 </excludeGroups>
             </properties>
         </profile>
@@ -801,8 +799,7 @@
                     io.dockstore.common.SlowTest,
                     io.dockstore.common.ToilOnlyTest,
                     io.dockstore.common.WorkflowTest,
-                    io.dockstore.client.cli.nested.WesTests,
-                    io.dockstore.common.BitBucketTest
+                    io.dockstore.client.cli.nested.WesTests
                 </excludeGroups>
             </properties>
         </profile>
@@ -818,17 +815,8 @@
                     io.dockstore.common.SlowTest,
                     io.dockstore.common.ToilOnlyTest,
                     io.dockstore.common.ToolTest,
-                    io.dockstore.client.cli.nested.WesTests,
-                    io.dockstore.common.BitBucketTest
+                    io.dockstore.client.cli.nested.WesTests
                 </excludeGroups>
-            </properties>
-        </profile>
-        <profile>
-            <id>bitbucket-tests</id>
-            <properties>
-                <skipTests>true</skipTests>
-                <skipITs>false</skipITs>
-                <groups>io.dockstore.common.BitBucketTest</groups>
             </properties>
         </profile>
         <profile>
@@ -842,8 +830,7 @@
                     io.dockstore.common.SlowTest,
                     io.dockstore.common.ToilOnlyTest,
                     io.dockstore.common.ConfidentialTest,
-                    io.dockstore.client.cli.nested.WesTests,
-                    io.dockstore.common.BitBucketTest
+                    io.dockstore.client.cli.nested.WesTests
                 </excludeGroups>
             </properties>
         </profile>
